@@ -1,0 +1,27 @@
+<div class="scroll">⌄</div>
+
+<style>
+  .scroll {
+    position: absolute;
+
+    bottom: 30px;
+
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    font-size: 2rem;
+
+    color: white;
+
+    opacity: 0.6;
+
+    animation: updown 2s infinite;
+  }
+
+  @keyframes updown {
+    50% {
+      transform: translate(-50%, 8px);
+    }
+  }
+</style>

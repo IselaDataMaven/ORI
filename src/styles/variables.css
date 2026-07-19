@@ -1,0 +1,111 @@
+:root {
+@import "./variables.css";
+    @import "./typography.css";
+    @import "./layout.css";
+    @import "./utilities.css";
+    @import "./animations.css";
+    @import "./magic.css";
+    /* ===========================
+   🎨 COLORES DEL REINO
+=========================== */
+
+    --color-night-900: #060816;
+    --color-night-800: #0b1020;
+    --color-night-700: #16213e;
+
+    --color-parchment: #f6eed8;
+    --color-paper: #fffaf0;
+
+    --color-gold: #e9c46a;
+    --color-gold-light: #f4d58d;
+
+    --color-magic: #8b5cf6;
+    --color-magic-light: #b794f4;
+
+    --color-cyan: #4cc9f0;
+
+    --color-success: #4ade80;
+
+    --color-danger: #ef4444;
+
+
+    /* ===========================
+   TEXTO
+=========================== */
+
+    --text-primary: #ffffff;
+
+    --text-secondary: #d4d4d8;
+
+    --text-muted: #94a3b8;
+
+
+    /* ===========================
+   BORDES
+=========================== */
+
+    --border-color: rgba(255, 255, 255, .08);
+
+
+    /* ===========================
+   SOMBRAS
+=========================== */
+
+    --shadow-soft: 0 10px 40px rgba(0, 0, 0, .35);
+
+    --shadow-magic: 0 0 30px rgba(139, 92, 246, .35);
+
+
+    /* ===========================
+   BORDES REDONDOS
+=========================== */
+
+    --radius-sm: 8px;
+
+    --radius-md: 14px;
+
+    --radius-lg: 24px;
+
+    --radius-xl: 40px;
+
+
+    /* ===========================
+   ESPACIADO
+=========================== */
+
+    --space-xs: .5rem;
+
+    --space-sm: 1rem;
+
+    --space-md: 2rem;
+
+    --space-lg: 4rem;
+
+    --space-xl: 8rem;
+
+
+    /* ===========================
+   TRANSICIONES
+=========================== */
+
+    --transition: .35s ease;
+
+}
+
+body {
+
+    font-family:
+
+        Inter,
+
+        system-ui,
+
+        sans-serif;
+
+    line-height: 1.7;
+
+    color: var(--text-primary);
+
+    background: var(--color-night-800);
+
+}

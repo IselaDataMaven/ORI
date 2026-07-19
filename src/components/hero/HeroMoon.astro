@@ -1,0 +1,129 @@
+<div class="moon"></div>
+
+<style>
+
+.moon{
+
+position:absolute;
+
+top:80px;
+
+right:12%;
+
+width:240px;
+
+height:240px;
+
+border-radius:50%;
+
+background:white;
+
+opacity:.9;
+
+box-shadow:
+
+0 0 80px rgba(255,255,255,.4);
+
+}
+
+</style>
+<div class="moon"></div>
+
+<style>
+  .moon {
+    position: absolute;
+
+    width: 260px;
+
+    height: 260px;
+
+    border-radius: 50%;
+
+    top: 80px;
+
+    right: 12%;
+
+    background: radial-gradient(circle at 30% 30%, #fffef8, #ece6d4, #d5cfbd);
+
+    overflow: hidden;
+
+    box-shadow:
+      0 0 40px rgba(255, 245, 200, 0.35),
+      0 0 120px rgba(255, 245, 200, 0.18),
+      0 0 220px rgba(255, 245, 200, 0.08);
+  }
+
+  .crater {
+    position: absolute;
+
+    border-radius: 50%;
+
+    background: rgba(170, 160, 145, 0.18);
+  }
+
+  .crater1 {
+    width: 34px;
+
+    height: 34px;
+
+    top: 55px;
+
+    left: 70px;
+  }
+
+  .crater2 {
+    width: 24px;
+
+    height: 24px;
+
+    top: 120px;
+
+    left: 150px;
+  }
+
+  .crater3 {
+    width: 18px;
+
+    height: 18px;
+
+    top: 165px;
+
+    left: 80px;
+  }
+</style>
+
+<div class="moon">
+  <span class="crater crater1"></span>
+
+  <span class="crater crater2"></span>
+
+  <span class="crater crater3"></span>
+</div>
+
+@keyframes breathe{
+
+0%{
+
+transform:translateY(0px);
+
+}
+
+50%{
+
+transform:translateY(-8px);
+
+}
+
+100%{
+
+transform:translateY(0px);
+
+}
+
+}
+
+.moon{
+
+animation:breathe 8s ease-in-out infinite;
+
+}
